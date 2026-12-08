@@ -1,3 +1,5 @@
+// minimal Beispiel für den Piezo Vibrations Sensor.
+// für eine Anleitung schaue in die readme.md Datei.
 
 const int ledPin=13; // Nutze digitalen Pin13 um anzuzeigen, ob eine Vibration detektiert wird. 
 // Alternativ kann auch über die Serielle Ausgabe der Zustand von Pin13 ausgegeben werden. Somit wird keine LED benötigt.
