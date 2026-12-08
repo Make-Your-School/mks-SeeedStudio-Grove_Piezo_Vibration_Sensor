@@ -9,5 +9,5 @@ Erschütterungen schalten die eingebaute LED ein.
 ## Serieller Monitor
 
 - öffne den Seriellen Monitor
-- stelle die Geschwindigkeit auf 9600 ein
+- stelle die Geschwindigkeit auf 115200 ein
 - `1` = Vibration erkannt, `0` = keine Vibration
