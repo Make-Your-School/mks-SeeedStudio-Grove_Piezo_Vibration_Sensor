@@ -1,5 +1,6 @@
 // minimal Beispiel für den Piezo Vibrations Sensor.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Piezo_Vibration_Sensor
 
 // Pin, an dem der Vibrations Sensor angeschlossen ist
 const int sensorPin = 2;
