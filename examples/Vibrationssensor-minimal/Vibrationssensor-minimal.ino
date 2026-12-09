@@ -18,7 +18,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Piezo_Vibration_Sensor_minimal.ino");
+    Serial.println("Vibrationssensor-minimal.ino");
 
     // der Sensor ist ein Eingang, die LED ein Ausgang
     pinMode(sensorPin, INPUT);
